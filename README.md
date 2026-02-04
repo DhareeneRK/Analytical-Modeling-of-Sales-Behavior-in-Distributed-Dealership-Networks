@@ -1,11 +1,11 @@
-# Analytical-Modeling-of-Sales-Behavior-in-Distributed-Dealership-Networks
+## Analytical-Modeling-of-Sales-Behavior-in-Distributed-Dealership-Networks
 
-🚗 Distributed Dealership Network Analyzer and Sales Monitor
+## Distributed Dealership Network Analyzer and Sales Monitor
 
 The Distributed Dealership Network Analyzer and Sales Monitor is a data-driven enterprise web platform designed to monitor, analyze, and optimize sales and inventory operations across a distributed network of automotive dealerships.
 The system provides real-time visibility, fair dealer performance evaluation, automated anomaly detection, and actionable analytics to support strategic decision-making.
 
-📌 About the Project
+## About the Project
 
 Large dealership networks often rely on delayed, manual, and sales-only evaluation methods, leading to unfair performance assessment, slow fraud detection, and inefficient inventory decisions.
 
@@ -23,42 +23,56 @@ Scales efficiently across multiple dealerships
 
 The system significantly improves reporting speed, evaluation fairness, and operational efficiency compared to traditional approaches.
 
-✨ Features
+## Features
 Dealership Operations
 
 ✔ Sales transaction entry and bulk upload (CSV/Excel)
+
 ✔ Real-time inventory updates and tracking
+
 ✔ Local sales and inventory reports
+
 ✔ Secure role-based access
 
 Executive Analytics
 
 ✔ Network-wide sales analytics dashboard
+
 ✔ Dealer performance ranking and benchmarking
+
 ✔ Sales trends and forecasting insights
+
 ✔ Regional and comparative analysis
 
 Anomaly Detection & Alerts
 
 ✔ ML-based anomaly detection (Isolation Forest)
+
 ✔ Early detection of fraudulent or abnormal transactions
+
 ✔ Automated alert generation and notifications
+
 ✔ Severity-based alert classification
 
 Performance Evaluation
 
 ✔ Multi-parameter dealer scoring (sales, growth, consistency)
+
 ✔ Context-aware evaluation for fair comparison
+
 ✔ Exportable reports (PDF/Excel)
 
-🧠 Analytics & Intelligence
+## Analytics & Intelligence
 
 ✔ Machine learning–based anomaly detection
+
 ✔ Predictive sales analytics
+
 ✔ Real-time and batch data processing
+
 ✔ Caching for low-latency dashboard responses
 
-📊 Tech Stack
+## Tech Stack
 Component	Technology
 Frontend	React.js, Redux, Chart.js
 Backend	Spring Boot (Java)
@@ -67,7 +81,7 @@ Machine Learning	Python (Scikit-learn – Isolation Forest)
 Analytics & Caching	Redis
 Security	JWT Authentication, Role-Based Access
 Architecture	REST APIs + Analytics Engine
-🏗 System Architecture
+## System Architecture
 
 The system follows a three-tier scalable architecture:
 
@@ -80,7 +94,7 @@ Analytics Layer for ML processing, anomaly detection, and reporting
 <img width="1200" height="575" alt="image" src="https://github.com/user-attachments/assets/747b02f2-030b-4d0d-9e9a-961ac48cd6c4" />
 
 
-🖥 Output Screens
+## Output Screens
 Output 1 – Login Page
 
 Secure authentication with JWT
@@ -125,7 +139,7 @@ Real-time inventory updates
 <img width="1022" height="557" alt="image" src="https://github.com/user-attachments/assets/43409b1b-de32-41f1-8bbd-3d98cb2b2c7d" />
 
 
-📈 Results & Impact
+## Results & Impact
 Metric	Improvement
 Reporting Latency	98–99% reduction
 Anomaly Detection Accuracy (F1)	91%
@@ -133,7 +147,8 @@ Dealer Satisfaction	+23% improvement
 Inventory Carrying Cost	18% reduction
 Stock-outs	32% reduction
 System Uptime	99.6%
-🚀 Business Impact
+
+## Business Impact
 
 Faster and more accurate decision-making
 
@@ -145,7 +160,7 @@ Improved inventory efficiency
 
 Scalable foundation for large dealership networks
 
-🔮 Future Enhancements
+## Future Enhancements
 
 Advanced predictive analytics using deep learning
 
@@ -157,7 +172,7 @@ Natural language analytics and chatbot integration
 
 Privacy-preserving analytics using federated learning
 
-📚 References
+## References
 
 ISO/IEC Software Architecture Standards
 
