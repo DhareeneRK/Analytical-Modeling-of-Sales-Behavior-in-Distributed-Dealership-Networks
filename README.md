@@ -112,6 +112,7 @@ Role-based access (Dealership / Executive)
 <img width="487" height="589" alt="image" src="https://github.com/user-attachments/assets/ca21f08f-8e3b-4cfb-8d68-d7f4e3cd806e" />
 
 
+
 Output 2 – Executive Dashboard
 
 KPI cards (Total Sales, Active Dealerships, Alerts)
@@ -125,6 +126,7 @@ Regional analytics view
 <img width="1051" height="566" alt="image" src="https://github.com/user-attachments/assets/c88f4684-e6d1-4335-800f-5e20ef682f3a" />
 
 
+
 Output 3 – Dealer Rankings
 
 Multi-metric performance table
@@ -134,6 +136,7 @@ Filters by region and date range
 Export reports (PDF/Excel)
 
 <img width="1075" height="583" alt="image" src="https://github.com/user-attachments/assets/811c5703-e7f3-4b03-817e-ed9755cfa4ef" />
+
 
 
 Output 4 – Sales & Inventory Entry
@@ -149,11 +152,17 @@ Real-time inventory updates
 
 ## Results & Impact
 Metric	Improvement
+
 Reporting Latency	98–99% reduction
+
 Anomaly Detection Accuracy (F1)	91%
+
 Dealer Satisfaction	+23% improvement
+
 Inventory Carrying Cost	18% reduction
+
 Stock-outs	32% reduction
+
 System Uptime	99.6%
 
 ## Business Impact
