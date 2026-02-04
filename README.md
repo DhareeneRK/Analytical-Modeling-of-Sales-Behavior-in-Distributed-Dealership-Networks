@@ -74,13 +74,21 @@ Performance Evaluation
 
 ## Tech Stack
 Component	Technology
+
 Frontend	React.js, Redux, Chart.js
+
 Backend	Spring Boot (Java)
+
 Database	MySQL
+
 Machine Learning	Python (Scikit-learn – Isolation Forest)
+
 Analytics & Caching	Redis
+
 Security	JWT Authentication, Role-Based Access
+
 Architecture	REST APIs + Analytics Engine
+
 ## System Architecture
 
 The system follows a three-tier scalable architecture:
